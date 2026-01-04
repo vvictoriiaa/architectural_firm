@@ -1,0 +1,169 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 93%; /* Ширина */
+    max-width: 1600px;
+    margin: 40px auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h1, h2, h3 {
+    color: #acacc1;
+    margin-top: 0;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+a {
+    text-decoration: none;
+    color: #8fa0e0;
+    transition: 0.3s;
+}
+
+.header-bar {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #333;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #666699;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* Заголовок стовпця */
+table th {
+    text-align: left;
+    padding: 18px 15px;
+    background-color: #252526;
+    color: #9999cc;
+    font-weight: 600;
+    border-bottom: 2px solid #666699;
+}
+
+/* Клітинка з даними */
+table td {
+    padding: 15px;
+    border-bottom: 1px solid #484848;
+    color: #cccccc;
+    vertical-align: middle;
+}
+
+.actions-cell {
+    text-align: right;
+    min-width: 250px;
+}
+
+table tr:hover {
+    background-color: #2a2a2a;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #666699;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #555588;
+}
+
+.btn-small {
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 13px;
+    margin-left: 5px;
+    background: transparent;
+    border: 1px solid #444;
+    color: #aaa;
+}
+
+.btn-small:hover {
+    border-color: #666699;
+    color: #fff;
+    background-color: #666699;
+}
+
+.btn-danger:hover {
+    border-color: #a74c4c;
+    background-color: #a74c4c;
+    color: white;
+}
+
+.status-badge {
+    font-weight: 600;
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background-color: rgba(255,255,255,0.05);
+}
+
+.nav-bar {
+    margin-bottom: 30px;
+    padding-bottom: 7px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Неактивна вкладка */
+.btn-nav {
+    padding: 10px 20px;
+    background-color: #252526;
+    color: #888;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-nav:hover {
+    background-color: #333;
+    color: #fff;
+    border-color: #666699;
+}
+
+/* Активна вкладка */
+.btn-nav.active {
+    background-color: #666699;
+    color: white;
+    border-color: #666699;
+}
+
